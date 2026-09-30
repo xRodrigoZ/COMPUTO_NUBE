@@ -1,0 +1,115 @@
+# =========================================================
+# SISTEMA OPERATIVO / EDITOR
+# =========================================================
+
+# Linux
+*~
+.directory
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+
+
+# =========================================================
+# JAVA / MAVEN - PCN_BACK
+# =========================================================
+
+PCN_BACK/target/
+PCN_BACK/.mvn/timing.properties
+
+*.class
+
+# Logs
+*.log
+
+
+# =========================================================
+# SPRING BOOT / CONFIGURACIÓN LOCAL
+# =========================================================
+
+# Variables de entorno
+.env
+.env.*
+!.env.example
+
+application-local.properties
+application-local.yml
+application-local.yaml
+
+application-dev.properties
+application-dev.yml
+application-dev.yaml
+
+
+# =========================================================
+# NODE / FRONTEND - PCN-FRONT
+# =========================================================
+
+PCN-FRONT/node_modules/
+PCN-FRONT/dist/
+PCN-FRONT/build/
+PCN-FRONT/.vite/
+PCN-FRONT/.cache/
+PCN-FRONT/coverage/
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+
+# =========================================================
+# DOCKER
+# =========================================================
+
+postgres_data/
+redis_data/
+
+*.docker.log
+
+
+# =========================================================
+# BASES DE DATOS / BACKUPS
+# =========================================================
+
+*.dump
+*.backup
+*.bak
+
+# Dumps generados localmente
+*.sql.gz
+*.sql.zip
+
+
+# =========================================================
+# ARCHIVOS TEMPORALES
+# =========================================================
+
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# Archivos de prueba temporales
+temp/
+tmp/
+
+
+# =========================================================
+# ARCHIVOS GENERADOS / SUBIDAS
+# =========================================================
+
+uploads/
+logs/
